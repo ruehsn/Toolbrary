@@ -63,4 +63,4 @@ gem "image_processing", "~> 2.2"
 
 gem "ruby-vips", "~> 2.3"
 
-gem "mcp", "~> 1.11"
+gem "mcp", "~> 1.12"
