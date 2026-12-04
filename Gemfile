@@ -57,7 +57,7 @@ gem "webauthn", "~> 3.5"
 
 gem "letter_opener_web", "~> 3.0", group: :development
 
-gem "anthropic", "~> 2.14"
+gem "anthropic", "~> 2.15"
 
 gem "image_processing", "~> 2.2"
 
