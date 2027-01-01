@@ -59,7 +59,7 @@ gem "letter_opener_web", "~> 3.0", group: :development
 
 gem "anthropic", "~> 2.14"
 
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 gem "ruby-vips", "~> 2.3"
 
